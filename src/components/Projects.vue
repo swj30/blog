@@ -5,6 +5,7 @@ import ProjectCard from './ProjectCard.vue'
 
 /**
  * 项目展示区块：项目卡片列表
+ * 包含：截图、标题、描述、技术栈标签
  */
 const router = useRouter()
 const { projects } = useProjects()
